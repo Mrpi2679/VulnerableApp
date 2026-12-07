@@ -150,6 +150,12 @@ dependencies {
     // https://mvnrepository.com/artifact/org.assertj/assertj-core
     testImplementation group: 'org.assertj', name: 'assertj-core', version: '3.17.2'
 
+    // https://mvnrepository.com/artifact/com.enofex/taikai
+    // Taikai provides predefined ArchUnit rules. Its ArchUnit version is pinned explicitly
+    // below so that the architecture tests do not drift when Taikai is upgraded.
+    testImplementation group: 'com.enofex', name: 'taikai', version: '3.1.0'
+    testImplementation group: 'com.tngtech.archunit', name: 'archunit', version: '1.5.1'
+
     // https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-test
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
 
